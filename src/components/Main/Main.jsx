@@ -6,7 +6,7 @@ import './Main.css';
 import { assets } from '../../assets/assets';
 import { Context } from '../../context/context';
 
-const API_URL = "http://localhost:5000";
+const API_URL ="https://gemini-ai-backend-1.onrender.com";
 
 const Main = () => {
     const {
