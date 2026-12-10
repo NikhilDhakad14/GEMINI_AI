@@ -4,7 +4,7 @@ import runChat from "../config/gemini";
 
 export const Context = createContext();
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://gemini-ai-backend-1.onrender.com";
 
 const ContextProvider = (props) => {
     // Load saved guest chats
