@@ -563,7 +563,9 @@ const Main = () => {
                 <p className="bottom-info">
                     Gemini may display inaccurate info, including about people,
                     so double-check its responses.
+                     <p>NIKHIL DHAKAD</p>
                 </p>
+               
             </div>
         </div>
     );
